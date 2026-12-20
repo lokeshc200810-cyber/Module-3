@@ -16,25 +16,31 @@ To write a Python program that accepts a string and removes the character at a s
 
 ## 💻 Program
 ```
-import re
+def remove(s, n):
+    a = ""
+    for i in range(len(s)):
+        if i != n:
+            a += s[i]
+    return a
 
-l1 = []
-items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
 
-for i in items:
-    if not re.search(r"e", i):
-        l1.append(i)
+text = input("Enter a string: ")
+n = int(input("Enter the index to remove: "))
 
-print("Original list:", items)
-print("Words without 'e':", l1)
+if 0 <= n < len(text):
+    result = remove(text, n)
+    print("Modified string:", result)
+else:
+    print("Invalid index.")
+
 ```
 
 ## Output
 ```
-Original list: ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
-Words without 'e': ['goal', 'sit']
-
+Enter a string: hello
+Enter the index to remove: 1
+Modified string: hllo
 ```
 ## Result
-The program successfully filters and returns all words that do not contain the letter 'e' using regular expressions.
+The program successfully removes the character at index n from the given string and displays the updated string.
 
