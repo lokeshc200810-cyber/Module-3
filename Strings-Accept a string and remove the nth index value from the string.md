@@ -15,8 +15,26 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+```
+import re
+
+l1 = []
+items = ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+
+for i in items:
+    if not re.search(r"e", i):
+        l1.append(i)
+
+print("Original list:", items)
+print("Words without 'e':", l1)
+```
 
 ## Output
+```
+Original list: ['goal', 'new', 'user', 'sit', 'eat', 'dinner']
+Words without 'e': ['goal', 'sit']
 
+```
 ## Result
+The program successfully filters and returns all words that do not contain the letter 'e' using regular expressions.
+
